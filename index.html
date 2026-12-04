@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ورود و ثبت‌نام | شیشه</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <span class="blob blob-a"></span>
+    <span class="blob blob-b"></span>
+    <span class="blob blob-c"></span>
+    <span class="grid-light"></span>
+  </div>
+
+  <main class="page">
+    <section class="card glass" aria-labelledby="cardTitle">
+      <header class="card-head">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">◈</span>
+          <span class="brand-name">شیشه</span>
+        </div>
+        <h1 class="card-title" id="cardTitle">ورود به حساب</h1>
+        <p class="card-sub" id="cardSub">برای ادامه، ایمیل و رمز عبور خود را وارد کنید.</p>
+      </header>
+
+      <div class="tabs" role="tablist" aria-label="انتخاب فرم">
+        <button type="button" class="tab is-active" id="tabLogin" role="tab"
+                aria-selected="true" aria-controls="loginForm">ورود</button>
+        <button type="button" class="tab" id="tabSignup" role="tab"
+                aria-selected="false" aria-controls="signupForm">ثبت‌نام</button>
+      </div>
+
+      <form class="form" id="loginForm" novalidate autocomplete="on">
+        <div class="field">
+          <label class="label" for="loginEmail">ایمیل</label>
+          <input class="input" id="loginEmail" name="email" type="email"
+                 inputmode="email" autocomplete="email"
+                 placeholder="name@example.com" dir="ltr">
+          <p class="error" id="loginEmailError" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label class="label" for="loginPassword">رمز عبور</label>
+          <input class="input" id="loginPassword" name="password" type="password"
+                 autocomplete="current-password" placeholder="••••••••">
+          <p class="error" id="loginPasswordError" role="alert"></p>
+        </div>
+
+        <button class="btn" type="submit">ورود</button>
+
+        <p class="switch">حساب ندارید؟ <a class="link" href="#signup" id="toSignup">ثبت‌نام کنید</a></p>
+      </form>
+
+      <form class="form is-hidden" id="signupForm" novalidate autocomplete="on">
+        <div class="field">
+          <label class="label" for="signupEmail">ایمیل</label>
+          <input class="input" id="signupEmail" name="email" type="email"
+                 inputmode="email" autocomplete="email"
+                 placeholder="name@example.com" dir="ltr">
+          <p class="error" id="signupEmailError" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label class="label" for="signupPassword">رمز عبور</label>
+          <input class="input" id="signupPassword" name="password" type="password"
+                 autocomplete="new-password" placeholder="حداقل ۸ نویسه">
+          <p class="error" id="signupPasswordError" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label class="label" for="signupRepeat">تکرار رمز عبور</label>
+          <input class="input" id="signupRepeat" name="repeat" type="password"
+                 autocomplete="new-password" placeholder="رمز را دوباره وارد کنید">
+          <p class="error" id="signupRepeatError" role="alert"></p>
+        </div>
+
+        <button class="btn" type="submit">ساخت حساب</button>
+
+        <p class="switch">حساب دارید؟ <a class="link" href="#login" id="toLogin">وارد شوید</a></p>
+      </form>
+
+      <p class="note" id="formNote" role="status"></p>
+    </section>
+
+    <p class="foot">محلی، بدون هیچ درخواست خارجی · فونت وزیرمتن</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
